@@ -1,0 +1,2 @@
+
+- running and accessing Postgres
